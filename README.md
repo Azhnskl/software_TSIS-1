@@ -2,6 +2,10 @@
 
 A bold, colorful, trilingual (EN / RU / KZ) personal portfolio built with plain HTML, CSS and JavaScript. No build step, no dependencies.
 
+## Live site
+
+- **Deployed portfolio:** https://aitore.freehosting.dev/?i=1
+
 ## Run it
 
 Open `index.html` in a browser. To serve it locally instead:
@@ -41,11 +45,6 @@ Keep the folders as they are: `index.html` loads `css/`, `js/` and `img/` by rel
 | Contact email | the `address` line in `js/main.js` |
 | Social links | the contact section in `index.html` |
 | Photos | `img/`, plus the matching `photo.*.alt` and `hero.photo.alt` keys |
-
-### Still to replace
-
-- **GitHub** and **LinkedIn** buttons in `index.html` currently point to the sites' home pages. Put in your profile URLs.
-- Have a native speaker read the Russian and Kazakh text in `js/content.js`.
 
 ## Contact links
 
