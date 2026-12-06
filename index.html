@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aitore Zhunuskul — Information Systems Student &amp; Math Tutor</title>
+  <meta name="description" content="Portfolio of Aitore Zhunuskul, Information Systems student and mathematics tutor in Almaty, Kazakhstan.">
+  <!-- Fonts: Unbounded (display) + Manrope (body). Both cover Latin and Cyrillic incl. Kazakh letters. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@600;800&display=swap&subset=cyrillic,cyrillic-ext">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#top" data-i18n-aria="name.full" aria-label="Aitore Zhunuskul">AZ</a>
+
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span data-i18n="nav.menu">Menu</span>
+      </button>
+
+      <nav id="site-menu" class="menu" data-i18n-aria="nav.label" aria-label="Main navigation">
+        <ul>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#teaching" data-i18n="nav.teaching">Teaching</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Outdoors</a></li>
+          <li><a href="#interests" data-i18n="nav.interests">Interests</a></li>
+          <li><a href="#future" data-i18n="nav.future">Future</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang" role="group" data-i18n-aria="lang.label" aria-label="Language">
+        <button class="lang-btn" type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button class="lang-btn" type="button" data-lang="ru" aria-pressed="false" lang="ru">RU</button>
+        <button class="lang-btn" type="button" data-lang="kk" aria-pressed="false" lang="kk">KZ</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="hero-text">
+        <p class="kicker" data-i18n="hero.kicker">Hi, I'm</p>
+        <h1 class="name"><span class="name-line" data-i18n="name.line1">Aitore</span><span class="name-line" data-i18n="name.line2">Zhunuskul</span></h1>
+        <p class="role" data-i18n="hero.role">3rd-year Information Systems student &amp; mathematics tutor</p>
+        <p class="lead" data-i18n="hero.lead">I build web apps, solve algorithm puzzles, and help students hit top UNT scores. Off screen I run marathons and climb peaks around Almaty.</p>
+        <p class="loc">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>
+          <span data-i18n="hero.loc">Almaty, Kazakhstan</span>
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#skills" data-i18n="hero.cta1">See my skills</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="hero.cta2">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <figure class="portrait">
+          <img src="img/portrait.jpg" width="658" height="533" data-i18n-alt="hero.photo.alt" alt="Aitore smiling with open arms in a white T-shirt, wood-paneled room behind him">
+        </figure>
+        <span class="sticker st-pink" style="--r:-8deg">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 7l4 7 3-4 6 10Z" fill="currentColor"/></svg>
+          <span data-i18n="st.peaks">3 peaks</span>
+        </span>
+        <span class="sticker st-yellow" style="--r:6deg"><span>45+/50</span>&nbsp;<span data-i18n="st.math">MATH</span></span>
+        <span class="sticker st-mint" style="--r:-4deg">2026 RUN</span>
+        <span class="sticker st-blue" style="--r:5deg">AI / ML</span>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <h2 class="reveal" data-i18n="edu.title">Education</h2>
+      <div class="grid g2">
+        <article class="card c-blue reveal">
+          <h3 data-i18n="edu.uni">University</h3>
+          <p class="strong">Kazakh-British Technical University (KBTU)</p>
+          <p data-i18n="edu.school">School of Information Technology and Engineering (SITE)</p>
+          <p><span class="sticker st-yellow" style="--r:-3deg" data-i18n="edu.major">Major: Information Systems, 3rd year</span></p>
+        </article>
+        <article class="card c-yellow reveal">
+          <h3 data-i18n="edu.courses">Relevant coursework</h3>
+          <ul class="list">
+            <li data-i18n="edu.c1">Programming Principles I &amp; II</li>
+            <li data-i18n="edu.c2">Data Structures and Algorithms</li>
+            <li data-i18n="edu.c3">Web Development</li>
+          </ul>
+        </article>
+        <article class="card c-mint reveal">
+          <h3 data-i18n="edu.hs">High school</h3>
+          <p class="strong">"Arstan" School</p>
+          <p data-i18n="edu.hsPlace">Almaty</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="reveal" data-i18n="skills.title">Technical skills</h2>
+      <div class="grid g2">
+        <article class="card reveal">
+          <h3 data-i18n="skills.lang">Programming languages</h3>
+          <p class="stickers">
+            <span class="sticker st-pink" style="--r:-4deg">C++</span>
+            <span class="sticker st-yellow" style="--r:3deg">Python</span>
+            <span class="sticker st-mint" style="--r:-2deg">JavaScript</span>
+          </p>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="skills.web">Web development &amp; frameworks</h3>
+          <p class="stickers">
+            <span class="sticker st-blue" style="--r:3deg">Angular</span>
+            <span class="sticker st-mint" style="--r:-3deg">Django</span>
+            <span class="sticker st-yellow" style="--r:2deg">HTML</span>
+            <span class="sticker st-pink" style="--r:-4deg">CSS</span>
+          </p>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="skills.db">Databases</h3>
+          <p class="stickers">
+            <span class="sticker st-blue" style="--r:-3deg">SQL</span>
+            <span class="sticker st-yellow" style="--r:4deg">PostgreSQL</span>
+          </p>
+        </article>
+        <article class="card c-ink reveal">
+          <h3 data-i18n="skills.core">Core strengths</h3>
+          <ul class="list">
+            <li data-i18n="skills.s1">Mathematics</li>
+            <li data-i18n="skills.s2">Algorithmic problem-solving</li>
+            <li data-i18n="skills.s3">Full-stack web development</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- TEACHING -->
+    <section id="teaching" class="section">
+      <h2 class="reveal" data-i18n="teach.title">Teaching &amp; achievements</h2>
+      <div class="grid g2">
+        <article class="card c-pink reveal">
+          <h3 data-i18n="teach.role1">Mathematics Teacher</h3>
+          <p class="strong">iPlus School</p>
+          <p data-i18n="teach.found">My mathematics foundation has been growing since school, and it shapes how I teach and how I code.</p>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="teach.role2">UNT Preparation Tutor</h3>
+          <p data-i18n="teach.unt">UNT stands for Unified National Testing. I have mentored many graduates to high overall scores, 100+ and 110+.</p>
+          <p class="stickers">
+            <span class="sticker st-yellow" style="--r:-3deg">100+</span>
+            <span class="sticker st-mint" style="--r:3deg">110+</span>
+            <span class="sticker st-blue" style="--r:-2deg">45+/50</span>
+          </p>
+          <p data-i18n="teach.stat">Students consistently score 45+ out of 50 in Mathematics.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section id="activities" class="section">
+      <h2 class="reveal" data-i18n="act.title">Running &amp; mountains</h2>
+      <div class="grid g2">
+        <article class="card c-mint reveal">
+          <h3 data-i18n="act.run">Running &amp; marathons</h3>
+          <p data-i18n="act.runText">Participant at these 2026 events:</p>
+          <p class="stickers">
+            <span class="sticker st-pink" style="--r:-3deg">Almaty Marathon 2026</span>
+            <span class="sticker st-yellow" style="--r:3deg">City Run 2026</span>
+          </p>
+        </article>
+        <article class="card c-blue reveal">
+          <h3 data-i18n="act.hike">Mountaineering &amp; hiking</h3>
+          <p data-i18n="act.hikeText">Summited:</p>
+          <p class="stickers">
+            <span class="sticker st-yellow" style="--r:-3deg">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 7l4 7 3-4 6 10Z" fill="currentColor"/></svg>Big Almaty Peak</span>
+            <span class="sticker st-mint" style="--r:3deg">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 7l4 7 3-4 6 10Z" fill="currentColor"/></svg>Kumbel Peak</span>
+            <span class="sticker st-pink" style="--r:-2deg">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 7l4 7 3-4 6 10Z" fill="currentColor"/></svg>Serkebayev Peak</span>
+          </p>
+        </article>
+      </div>
+
+      <div class="gallery">
+        <figure class="photo reveal" style="--r:-2deg">
+          <img src="img/big-almaty.jpg" width="538" height="594" loading="lazy" data-i18n-alt="photo.big.alt" alt="Aitore at the Big Almaty Peak summit sign, holding a Kazakhstan flag above mountain ridges">
+          <figcaption>Big Almaty Peak</figcaption>
+        </figure>
+        <figure class="photo reveal" style="--r:1.5deg">
+          <img src="img/kumbel.jpg" width="530" height="631" loading="lazy" data-i18n-alt="photo.kumbel.alt" alt="Aitore smiling beside the Kumbel Peak plaque, both hands in a rock sign, under a cloudy sky">
+          <figcaption>Kumbel Peak</figcaption>
+        </figure>
+        <figure class="photo reveal" style="--r:-1deg">
+          <img src="img/serkebayev.jpg" width="531" height="638" loading="lazy" data-i18n-alt="photo.serk.alt" alt="Aitore in an orange jacket next to the Mount Serkebay sign in the snow, with misty mountains behind">
+          <figcaption>Serkebayev Peak</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- INTERESTS -->
+    <section id="interests" class="section">
+      <h2 class="reveal" data-i18n="int.title">Personal interests</h2>
+      <div class="grid g2">
+        <article class="card reveal">
+          <h3 data-i18n="int.songs">Favorite songs</h3>
+          <ul class="list">
+            <li>"P.I.M.P." — 50 Cent</li>
+            <li>"Lift" — Pizza</li>
+          </ul>
+        </article>
+        <article class="card c-yellow reveal">
+          <h3 data-i18n="int.life">Outdoors &amp; apps</h3>
+          <p data-i18n="int.lifeText">Running, mountain hiking, and a general interest in apps like Snapchat.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FUTURE PLANS -->
+    <section id="future" class="section">
+      <h2 class="reveal" data-i18n="future.title">Future plans</h2>
+      <article class="card c-blue wide reveal">
+        <h3 data-i18n="future.lead">A career in Artificial Intelligence</h3>
+        <p data-i18n="future.text">I want to grow in AI and go deeper into machine learning, applied models, and intelligent systems, where mathematics, algorithms, and software engineering meet.</p>
+        <p class="stickers">
+          <span class="sticker st-yellow" style="--r:-3deg">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4Z" fill="currentColor"/></svg>AI / ML</span>
+          <span class="sticker st-mint" style="--r:2deg" data-i18n="future.t1">Machine learning</span>
+          <span class="sticker st-pink" style="--r:-2deg" data-i18n="future.t2">Applied models</span>
+          <span class="sticker st-white" style="--r:3deg" data-i18n="future.t3">Intelligent systems</span>
+        </p>
+      </article>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="card c-ink contact reveal">
+        <h2 data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.lead">Want to talk about a project, tutoring, or a hike? Reveal my portfolio email below.</p>
+        <button id="email-reveal" class="btn btn-primary" type="button" data-i18n="contact.reveal">Reveal email</button>
+        <p id="email-out" hidden><span data-i18n="contact.revealed">Email address:</span> <a id="email-link" class="email" href="#contact"></a></p>
+        <p class="links">
+          <span class="sr" data-i18n="contact.links">Profiles</span>
+          <a class="btn btn-ghost-light" href="https://t.me/zhunuskul" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a class="btn btn-ghost-light" href="https://www.instagram.com/aitore.zh/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> <span data-i18n="name.full">Aitore Zhunuskul</span> · <span data-i18n="footer.note">Made in Almaty.</span></p>
+  </footer>
+
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

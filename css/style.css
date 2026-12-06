@@ -1,0 +1,187 @@
+/* ==========================================================================
+   Aitore Zhunuskul — portfolio styles
+   1. Reset  2. Tokens  3. Base  4. Header  5. Hero  6. Sections & cards
+   7. Stickers  8. Contact/footer  9. Motion  10. Breakpoints
+   ========================================================================== */
+
+/* 1. Modern reset ---------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { line-height: 1.6; -webkit-font-smoothing: antialiased; }
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; cursor: pointer; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { overflow-wrap: anywhere; }
+
+/* 2. Design tokens --------------------------------------------------------- */
+:root {
+  --ink: #14122b;          /* text, borders, shadows */
+  --paper: #eef1ff;        /* page background */
+  --white: #ffffff;
+  --blue: #3a4bff;         /* white text on it: ~6.6:1 */
+  --pink: #ff4d8d;         /* ink text on it: ~5.9:1 */
+  --yellow: #ffd23f;       /* ink text on it: ~12:1 */
+  --mint: #3debb0;         /* ink text on it: ~11:1 */
+
+  --grad-hero: linear-gradient(135deg, var(--yellow) 0%, var(--pink) 55%, var(--blue) 100%);
+  --border: 3px solid var(--ink);
+  --shadow: 5px 5px 0 var(--ink);          /* solid sticker shadow */
+  --shadow-sm: 3px 3px 0 var(--ink);
+  --r-card: 22px;
+  --r-pill: 999px;
+
+  --font-display: "Unbounded", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Manrope", "Segoe UI", system-ui, sans-serif;
+
+  --s1: .5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2.5rem; --s5: 4.5rem;
+  --header-h: 76px;
+}
+
+/* 3. Base ------------------------------------------------------------------ */
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+  overflow-x: hidden;   /* safety net; layout itself should never overflow */
+}
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+.c-ink :focus-visible { outline-color: var(--yellow); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: var(--s2); top: -4rem; z-index: 100; background: var(--yellow); border: var(--border); padding: .6rem 1rem; border-radius: var(--r-pill); font-weight: 800; }
+.skip:focus { top: var(--s1); }
+
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; }
+h2 { font-size: clamp(1.6rem, 5vw, 2.6rem); font-weight: 800; margin-bottom: var(--s3); }
+h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: var(--s1); }
+.strong { font-weight: 800; font-size: 1.1rem; }
+
+/* 4. Header ---------------------------------------------------------------- */
+.site-header { position: sticky; top: 0; z-index: 50; background: var(--yellow); border-bottom: var(--border); }
+.bar { max-width: 1200px; margin: 0 auto; padding: .6rem var(--s2); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
+.brand { display: grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0 .8rem; background: var(--ink); color: var(--yellow); font-family: var(--font-display); font-weight: 800; border-radius: var(--r-pill); text-decoration: none; transition: transform .2s; }
+.brand:hover { transform: rotate(-6deg) scale(1.06); }
+
+.menu-toggle { margin-left: auto; min-height: 44px; padding: 0 1rem; background: var(--white); border: var(--border); border-radius: var(--r-pill); font-weight: 800; box-shadow: var(--shadow-sm); }
+.menu { flex-basis: 100%; order: 3; display: none; }
+.menu.is-open { display: block; }
+.menu ul { display: grid; gap: var(--s1); padding-top: var(--s1); }
+.menu a { display: flex; align-items: center; min-height: 44px; padding: 0 1rem; color: var(--ink); font-weight: 800; text-decoration: none; background: var(--white); border: var(--border); border-radius: var(--r-pill); }
+.menu a:hover { background: var(--mint); }
+
+.lang { display: flex; gap: 4px; }
+.lang-btn { min-width: 44px; min-height: 44px; padding: 0 .5rem; background: var(--white); border: var(--border); border-radius: var(--r-pill); font-weight: 800; transition: transform .15s, background .15s; }
+.lang-btn:hover { transform: translateY(-2px) rotate(-4deg); }
+.lang-btn:active { transform: scale(.92); }
+.lang-btn[aria-pressed="true"] { background: var(--ink); color: var(--white); box-shadow: var(--shadow-sm); }
+
+/* 5. Hero ------------------------------------------------------------------ */
+.hero { max-width: 1200px; margin: 0 auto; padding: var(--s4) var(--s2) var(--s5); display: grid; gap: var(--s4); scroll-margin-top: var(--header-h); }
+.hero > * { min-width: 0; }
+.kicker { font-weight: 800; font-size: 1.15rem; margin-bottom: var(--s1); }
+.name { font-size: clamp(2.3rem, 9.5vw, 5.6rem); font-weight: 800; letter-spacing: -.02em; }
+.role { margin-top: var(--s2); font-size: 1.2rem; font-weight: 800; max-width: 32ch; }
+.lead { margin-top: var(--s2); max-width: 52ch; font-size: 1.05rem; }
+.loc { display: flex; align-items: center; gap: .4rem; margin-top: var(--s2); font-weight: 600; }
+.icon { width: 1.1em; height: 1.1em; flex: none; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s3); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 1.4rem; font-weight: 800; text-decoration: none; border: var(--border); border-radius: var(--r-pill); box-shadow: var(--shadow-sm); transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--ink); }
+.btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.btn-primary { background: var(--pink); color: var(--ink); }
+.btn-ghost { background: var(--white); color: var(--ink); }
+.btn-ghost-light { background: var(--white); color: var(--ink); box-shadow: 3px 3px 0 var(--yellow); }
+
+.hero-art { position: relative; min-height: 340px; display: grid; place-items: center; }
+.badge { width: min(72%, 260px); aspect-ratio: 1; display: grid; place-items: center; background: var(--grad-hero); border: var(--border); border-radius: 38% 62% 55% 45% / 48% 40% 60% 52%; box-shadow: 8px 8px 0 var(--ink); font-family: var(--font-display); font-weight: 800; font-size: clamp(3rem, 14vw, 5.5rem); color: var(--ink); }
+.hero-art .sticker { position: absolute; }
+.hero-art .st-pink { top: 6%; left: 2%; }
+.hero-art .st-yellow { right: 2%; top: 34%; }
+.hero-art .st-mint { bottom: 6%; left: 8%; }
+
+/* 6. Sections & cards ------------------------------------------------------ */
+.section { max-width: 1200px; margin: 0 auto; padding: var(--s4) var(--s2); scroll-margin-top: var(--header-h); }
+.grid { display: grid; gap: var(--s3); }
+.grid > * { min-width: 0; }
+.card { background: var(--white); border: var(--border); border-radius: var(--r-card); box-shadow: var(--shadow); padding: var(--s3); display: grid; gap: var(--s1); align-content: start; transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translate(-3px, -3px) rotate(-.4deg); box-shadow: 8px 8px 0 var(--ink); }
+.c-blue { background: var(--blue); color: var(--white); }
+.c-pink { background: var(--pink); }
+.c-yellow { background: var(--yellow); }
+.c-mint { background: var(--mint); }
+.c-ink { background: var(--ink); color: var(--white); }
+.list { display: grid; gap: .4rem; }
+.list li { padding-left: 1.4rem; position: relative; font-weight: 600; }
+.list li::before { content: ""; position: absolute; left: 0; top: .55em; width: .7rem; height: .7rem; background: currentColor; transform: rotate(45deg); border-radius: 2px; }
+
+/* 7. Stickers -------------------------------------------------------------- */
+.stickers { display: flex; flex-wrap: wrap; gap: .8rem; padding: .3rem .3rem .5rem 0; }
+.sticker { display: inline-flex; align-items: center; gap: .35rem; max-width: 100%; padding: .4rem .9rem; min-height: 44px; font-weight: 800; line-height: 1.2; color: var(--ink); border: var(--border); border-radius: 14px; box-shadow: var(--shadow-sm); transform: rotate(var(--r, 0deg)); transition: transform .2s cubic-bezier(.3, 1.6, .5, 1); }
+.sticker:hover { transform: rotate(0deg) scale(1.08) translateY(-2px); }
+.sticker:active { transform: scale(.94); }
+.st-pink { background: var(--pink); }
+.st-yellow { background: var(--yellow); }
+.st-mint { background: var(--mint); }
+.st-blue { background: var(--blue); color: var(--white); }
+
+/* 8. Contact & footer ------------------------------------------------------ */
+.contact { padding: var(--s4) var(--s3); justify-items: start; gap: var(--s2); }
+.contact h2 { margin: 0; }
+.contact p { max-width: 55ch; }
+.email { color: var(--yellow); font-weight: 800; overflow-wrap: anywhere; }
+.links { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.site-footer { text-align: center; padding: var(--s4) var(--s2); font-weight: 600; }
+
+/* 9. Motion ---------------------------------------------------------------- */
+.js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .6s ease, transform .6s ease; }
+.js .reveal.in-view { opacity: 1; transform: none; }
+/* After reveal, restore the snappy hover transition on cards */
+.js .card.reveal.in-view { transition: opacity .6s ease, transform .2s, box-shadow .2s; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  .js .reveal { opacity: 1; transform: none; }
+  .card:hover, .btn:hover, .sticker:hover, .lang-btn:hover, .brand:hover { transform: none; }
+}
+
+/* 10. Breakpoints (mobile-first) ------------------------------------------- */
+@media (min-width: 768px) {
+  .menu-toggle { display: none; }
+  .menu { display: block; flex-basis: auto; order: 0; margin-left: auto; }
+  .menu ul { display: flex; padding: 0; gap: 2px; }
+  .menu a { background: transparent; border-color: transparent; padding: 0 .7rem; }
+  .menu a:hover { background: var(--white); border-color: var(--ink); }
+  .lang { margin-left: var(--s1); }
+  .hero { grid-template-columns: 1.2fr .8fr; align-items: center; padding-top: var(--s5); }
+  .grid.g2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .section, .hero { padding-left: var(--s3); padding-right: var(--s3); }
+  .bar { padding-left: var(--s3); padding-right: var(--s3); }
+}
+@media (min-width: 1100px) {
+  .menu a { padding: 0 1rem; }
+}
+
+/* 11. Peak photo gallery --------------------------------------------------- */
+.gallery { display: grid; gap: var(--s3); margin-top: var(--s4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.photo { min-width: 0; background: var(--white); border: var(--border); border-radius: var(--r-card); box-shadow: var(--shadow); padding: .6rem .6rem 0; overflow: hidden; }
+.photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; border: 2px solid var(--ink); }
+.photo figcaption { padding: .7rem .4rem .8rem; font-family: var(--font-display); font-weight: 600; font-size: .95rem; }
+@media (min-width: 768px) {
+  .photo { transform: rotate(var(--r, 0deg)); }
+  .js .photo.reveal:not(.in-view) { transform: translateY(28px) rotate(var(--r, 0deg)); }
+  .js .photo.reveal.in-view { transform: rotate(var(--r, 0deg)); }
+}
+@media (prefers-reduced-motion: reduce) { .photo { transform: none !important; } }
+
+/* 12. Portrait (hero photo), wide cards, nav wrapping ---------------------- */
+.portrait { width: min(78%, 330px); aspect-ratio: 1; overflow: hidden; background: var(--grad-hero); border: var(--border); border-radius: 38% 62% 55% 45% / 48% 40% 60% 52%; box-shadow: 8px 8px 0 var(--ink); }
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+.hero-art .st-blue { right: 2%; bottom: 8%; }
+.st-white { background: var(--white); }
+.card.wide { grid-column: 1 / -1; }
+.menu ul { flex-wrap: wrap; }
+@media (min-width: 768px) and (max-width: 1099px) { .menu a { padding: 0 .5rem; font-size: .9rem; } }
+
+.name-line { display: block; }
